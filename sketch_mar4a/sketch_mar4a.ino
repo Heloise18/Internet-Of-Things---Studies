@@ -80,10 +80,6 @@ void loop() {
 }
 
 
-
-
-
-
 // PSEUDOCODIGO DA CONVERSÃO
 
 // for(lista de BINARIOS){

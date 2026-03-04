@@ -1,0 +1,9 @@
+Esteira ->  ON detecção de luz e temperatura < 35°C
+Detecção de luz -> ldr 
+
+
+Liga leds maquina -> 
+3 leds: 
+1( STATUS) Se esta conectado todas as esps
+2(esteira ligada) ESTEIRA
+3(quando detecta luz) LDR
