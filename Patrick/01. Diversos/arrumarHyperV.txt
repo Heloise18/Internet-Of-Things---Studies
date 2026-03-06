@@ -1,0 +1,3 @@
+bcdedit /set hypervisorlaunchtype off
+dism /online /disable-feature /featurename:Microsoft-Hyper-V-All
+dism /online /disable-feature /featurename:VirtualMachinePlatform
